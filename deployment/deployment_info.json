@@ -1,0 +1,10 @@
+{
+    "network": "BNB Smart Chain Testnet",
+    "chain_id": 97,
+    "token_name": "42 Academy Token",
+    "token_symbol": "42AT",
+    "deployer": "0x628D330c54a403e96D21c02CC609641D6E50BD10",
+    "contract_address": "0x16a0f693b377F72d0f5Adca4F6190033B252f50a",
+    "transaction_hash": "9a8c4985c7997df4aa12cfc3894ca34341f7960fa1eb743849c6cb14e8af0e31",
+    "block_number": 147318950
+}
